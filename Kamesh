@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery</title>
+  <style>
+    body{margin:0;font-family:Arial,sans-serif;background:#111;color:#fff}
+    header{padding:20px;text-align:center;background:#1b1b1b;position:sticky;top:0}
+    nav{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    nav a{color:#fff;text-decoration:none;background:#333;padding:10px 14px;border-radius:10px}
+    .hero{padding:30px 18px;text-align:center}
+    .section{padding:18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+    .card{background:#1e1e1e;border-radius:16px;overflow:hidden;padding:10px}
+    .card img,.card video{width:100%;border-radius:12px}
+    .btn{margin-top:8px;width:100%;padding:10px;border:0;border-radius:10px;background:#2d6cdf;color:#fff}
+    .comment{margin-top:8px;width:100%;padding:10px;border-radius:10px;border:1px solid #444;background:#111;color:#fff;box-sizing:border-box}
+    h2{margin:0 0 12px}
+    .tag{display:inline-block;background:#2a2a2a;padding:6px 10px;border-radius:999px;margin:4px;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gallery</h1>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#videos">Videos</a>
+      <a href="#categories">Categories</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>My Personal Website</h2>
+    <p>Photos, videos, and categories in one place.</p>
+  </div>
+
+  <div class="section" id="gallery">
+    <h2>Gallery</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://picsum.photos/400/300?random=1" alt="photo">
+        <button class="btn">❤️ Like</button>
+        <input class="comment" type="text" placeholder="Write a comment..." />
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/400/300?random=2" alt="photo">
+        <button class="btn">❤️ Like</button>
+        <input class="comment" type="text" placeholder="Write a comment..." />
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="videos">
+    <h2>Videos</h2>
+    <div class="grid">
+      <div class="card">
+        <video controls>
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        </video>
+        <button class="btn">❤️ Like</button>
+        <input class="comment" type="text" placeholder="Write a comment..." />
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="categories">
+    <h2>Categories</h2>
+    <span class="tag">Friends</span>
+    <span class="tag">Family</span>
+    <span class="tag">Travel</span>
+    <span class="tag">College</span>
+    <span class="tag">Nature</span>
+  </div>
+</body>
+</html>
